@@ -1,2 +1,0 @@
-# Exclude raw MNIST binaries (auto-downloaded by torchvision.datasets.MNIST)
-data/MNIST/
